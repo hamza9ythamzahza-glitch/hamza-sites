@@ -48,11 +48,11 @@ const works = [
     image: "",
   },
   {
-    name: "ZAARISHOP",
+    name: "ZAARI SHOP",
     place: "Boutique",
     tag: "Mode",
-    line: "Boutique streetwear masculine. Vitrine, produits et commande WhatsApp. (en cours)",
-    href: "#",
+    line: "Boutique streetwear masculine. T-shirts, hoodies, jeans et sneakers. Prix en dirhams.",
+    href: "https://zaari.space/",
     image: "",
   },
 ];
