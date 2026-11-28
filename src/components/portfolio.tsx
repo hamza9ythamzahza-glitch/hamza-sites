@@ -39,6 +39,22 @@ const works = [
     href: "https://www.luxaura.space/",
     image: "/work/luxaura.jpg",
   },
+  {
+    name: "Barber Studio",
+    place: "Demo",
+    tag: "Barber",
+    line: "Salon de coiffure premium. Réservation WhatsApp, services et ambiance élégante.",
+    href: "https://barber-demo.vercel.app/",
+    image: "",
+  },
+  {
+    name: "ZAARISHOP",
+    place: "Boutique",
+    tag: "Mode",
+    line: "Boutique streetwear masculine. Vitrine, produits et commande WhatsApp. (en cours)",
+    href: "#",
+    image: "",
+  },
 ];
 
 export function Portfolio() {
@@ -63,7 +79,7 @@ export function Portfolio() {
             Des sites pour des commerces qui existent.
           </h1>
           <p className="mt-5 max-w-xl text-lg text-muted">
-            Cinq projets en ligne. Ouvre le lien, regarde le travail, puis écris si tu veux le même genre de site.
+            Sept projets en ligne. Ouvre le lien, regarde le travail, puis écris si tu veux le même genre de site.
           </p>
         </section>
 
@@ -80,9 +96,9 @@ export function Portfolio() {
                   <img src={work.image} alt="" className="aspect-[16/10] w-full object-cover object-top" />
                 ) : (
                   <div className="flex aspect-[16/10] flex-col justify-end bg-fg p-8 text-bg">
-                    <p className="text-sm tracking-widest text-bg/70">YOUCAN</p>
-                    <p className="mt-3 font-display text-4xl md:text-5xl" dir="rtl">
-                      جمال طبيعي يدوم
+                    <p className="text-sm tracking-widest text-bg/70">{work.tag.toUpperCase()}</p>
+                    <p className="mt-3 font-display text-4xl md:text-5xl">
+                      {work.name}
                     </p>
                   </div>
                 )}
